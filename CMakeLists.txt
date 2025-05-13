@@ -9,5 +9,6 @@ set(SOURCE
 )
 ADD_EXECUTABLE(rockit_uvc ${SOURCE})
 target_link_libraries(rockit_uvc rkuvc rockit)
+target_link_libraries(rockit_uvc PRIVATE pthread)
 
 install(TARGETS rockit_uvc DESTINATION bin)
